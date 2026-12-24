@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3938",
+ "url": "https://digi.ceskearchivy.cz/3938",
+ "scan_url": "https://digi.ceskearchivy.cz/3938/{scan}",
+ "signature": "Humpolec 8 1861-1874",
+ "parish": "Humpolec",
+ "district": "Pelhřimov",
+ "places": [
+  "Humpolec"
+ ],
+ "records": {
+  "N": "1861–1874"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1861,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Obsahuje i zápisy „in subsidium parochiae Jiřicensis“. Elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

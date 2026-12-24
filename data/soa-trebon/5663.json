@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5663",
+ "url": "https://digi.ceskearchivy.cz/5663",
+ "scan_url": "https://digi.ceskearchivy.cz/5663/{scan}",
+ "signature": "Mladé Bříště 7 1778-1850",
+ "parish": "Mladé Bříště",
+ "district": "Pelhřimov",
+ "places": [
+  "Mladé Bříště",
+  "Staré Bříště",
+  "Vlčí Hory",
+  "Komorovice",
+  "Vystrkov",
+  "Záhoří",
+  "Kletečná",
+  "Milotice",
+  "Onšovice",
+  "Velký Rybník",
+  "Hojkovy",
+  "Orlov",
+  "Mysletín"
+ ],
+ "records": {
+  "O": "1778–1850"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "place": "Mladé Bříště",
+   "note": "začátek oddílu",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1814,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "place": "Staré Bříště",
+   "note": "začátek oddílu",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "place": "Vlčí Hory",
+   "note": "začátek oddílu",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "place": "Komorovice",
+   "note": "začátek oddílu",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "place": "Vystrkov",
+   "note": "začátek oddílu",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "place": "Záhoří",
+   "note": "začátek oddílu",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1817,
+   "page": "fol. 7",
+   "place": "Záhoří",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1844,
+   "page": "12",
+   "place": "Záhoří",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1839,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "place": "Kletečná",
+   "note": "začátek oddílu",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Po vsích. Rejstřík je kniha 5667."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

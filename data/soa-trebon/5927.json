@@ -305,6 +305,12 @@
    "year": 1809,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1761,
+   "by": "danieljohanis-ops"
   }
  ],
  "sources": [
@@ -315,6 +321,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
   }
  ]
 }

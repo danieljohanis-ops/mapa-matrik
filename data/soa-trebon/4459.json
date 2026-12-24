@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4459",
+ "url": "https://digi.ceskearchivy.cz/4459",
+ "scan_url": "https://digi.ceskearchivy.cz/4459/{scan}",
+ "signature": "Jiřice 19 1880-1918",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice"
+ ],
+ "records": {
+  "O": "1880–1918"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1888,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1906,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1909,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "S rejstříkem."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

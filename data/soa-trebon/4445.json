@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4445",
+ "url": "https://digi.ceskearchivy.cz/4445",
+ "scan_url": "https://digi.ceskearchivy.cz/4445/{scan}",
+ "signature": "Jiřice 5 1825-1842",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "N": "1825–1842"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1835,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1840,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Po vsích; Jiřice asi sn. 2–34."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

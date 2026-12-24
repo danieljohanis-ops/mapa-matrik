@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6314",
+ "url": "https://digi.ceskearchivy.cz/6314",
+ "scan_url": "https://digi.ceskearchivy.cz/6314/{scan}",
+ "signature": "Pelhřimov 6 1785-1803",
+ "parish": "Pelhřimov",
+ "district": "Pelhřimov",
+ "places": [
+  "Pelhřimov"
+ ],
+ "records": {
+  "N": "1785–1803",
+  "O": "1785–1803",
+  "Z": "1785–1803",
+  "iN": "1785–1803"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1801,
+   "months": "VI–X",
+   "page": "232",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "X–II",
+   "page": "233",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1802,
+   "months": "VI–XI",
+   "page": "235",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 255,
+   "type": "iN",
+   "letters": "K–M",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 259,
+   "type": "iN",
+   "letters": "P–R",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Oddaní 1801–1803 kolem sn. 240–245, za nimi rejstřík narozených (sn. ~255–259, podle písmen, s rokem)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

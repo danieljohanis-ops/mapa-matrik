@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10220",
+ "url": "https://digi.ceskearchivy.cz/10220",
+ "scan_url": "https://digi.ceskearchivy.cz/10220/{scan}",
+ "signature": "Jiřice 21A 1888-1933",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "Z": "1888–1933"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1896,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1909,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1910,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1921,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1922,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

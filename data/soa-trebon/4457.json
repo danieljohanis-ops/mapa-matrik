@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4457",
+ "url": "https://digi.ceskearchivy.cz/4457",
+ "scan_url": "https://digi.ceskearchivy.cz/4457/{scan}",
+ "signature": "Jiřice 17 1843-1860",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice"
+ ],
+ "records": {
+  "O": "1843–1860"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1854,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "S rejstříkem."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

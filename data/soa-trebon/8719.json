@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8719",
+ "url": "https://digi.ceskearchivy.cz/8719",
+ "scan_url": "https://digi.ceskearchivy.cz/8719/{scan}",
+ "signature": "Zachotín 9 1866-1930",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "Z": "1866–1930"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1879,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1879,
+   "months": "VII–X",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1884,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1884,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1885,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

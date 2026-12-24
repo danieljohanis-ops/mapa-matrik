@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8712",
+ "url": "https://digi.ceskearchivy.cz/8712",
+ "scan_url": "https://digi.ceskearchivy.cz/8712/{scan}",
+ "signature": "Zachotín 2 1800-1812",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "N": "1800–1808",
+  "O": "1800–1812",
+  "Z": "1800–1808"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1800,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

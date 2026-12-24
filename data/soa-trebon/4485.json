@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4485",
+ "url": "https://digi.ceskearchivy.cz/4485",
+ "scan_url": "https://digi.ceskearchivy.cz/4485/{scan}",
+ "signature": "Jiřice 45 1877-1925",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice"
+ ],
+ "records": {
+  "Z": "1877–1925"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1915,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

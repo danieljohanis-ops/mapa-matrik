@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10216",
+ "url": "https://digi.ceskearchivy.cz/10216",
+ "scan_url": "https://digi.ceskearchivy.cz/10216/{scan}",
+ "signature": "Jiřice 16A 1897-1914",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "N": "1897–1914"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1909,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1910,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1911,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1914,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

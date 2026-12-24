@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8720",
+ "url": "https://digi.ceskearchivy.cz/8720",
+ "scan_url": "https://digi.ceskearchivy.cz/8720/{scan}",
+ "signature": "Zachotín 10 1788-1946",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "iN": "1788–1946",
+  "iO": "1788–1946",
+  "iZ": "1788–1946"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "D",
+   "note": "narození 1788–1812, vpravo „Matrica II“ od 1800",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "letters": "M",
+   "note": "1788–1815",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "letters": "M",
+   "note": "1816–1842",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "letters": "U",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 54,
+   "type": "iO",
+   "letters": "M",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Abecední rejstřík N/O/Z; sloupce rok, jméno a obec, číslo matriky, folio. Narození do sn. ~50, oddaní do sn. ~64, zemřelí od sn. 66."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

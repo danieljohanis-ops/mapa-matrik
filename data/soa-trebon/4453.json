@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4453",
+ "url": "https://digi.ceskearchivy.cz/4453",
+ "scan_url": "https://digi.ceskearchivy.cz/4453/{scan}",
+ "signature": "Jiřice 13 1854-1868",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "N": "1854–1868"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1867,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

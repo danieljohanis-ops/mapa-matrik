@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8718",
+ "url": "https://digi.ceskearchivy.cz/8718",
+ "scan_url": "https://digi.ceskearchivy.cz/8718/{scan}",
+ "signature": "Zachotín 8 1808-1865",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "Z": "1808–1865"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1828,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1837,
+   "page": "42",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1838,
+   "months": "I–V",
+   "page": "43",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1838,
+   "year_to": 1839,
+   "months": "IX–VI",
+   "page": "44",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1839,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1846,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1859,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Snímek = dvojstrana (Pagina Matricis Mortuorum + pokračování vpravo); strana ≈ snímek − 4."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4593",
+ "url": "https://digi.ceskearchivy.cz/4593",
+ "scan_url": "https://digi.ceskearchivy.cz/4593/{scan}",
+ "signature": "Kaliště 9 1851-1904",
+ "parish": "Kaliště",
+ "district": "Pelhřimov",
+ "places": [
+  "Kaliště"
+ ],
+ "records": {
+  "O": "1851–1904"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1860,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1881,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

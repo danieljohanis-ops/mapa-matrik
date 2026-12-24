@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7146",
+ "url": "https://digi.ceskearchivy.cz/7146",
+ "scan_url": "https://digi.ceskearchivy.cz/7146/{scan}",
+ "signature": "Senožaty 2 1735-1777",
+ "parish": "Senožaty",
+ "district": "Pelhřimov",
+ "places": [
+  "Senožaty"
+ ],
+ "records": {
+  "N": "1735–1777",
+  "O": "1735–1777",
+  "Z": "1735–1777"
+ },
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1773,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Část 1771–1777 má vlastní stránkování a rejstříky podle křestních jmen (sn. ~195–258)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

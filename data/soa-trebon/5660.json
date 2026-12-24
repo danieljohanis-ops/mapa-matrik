@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5660",
+ "url": "https://digi.ceskearchivy.cz/5660",
+ "scan_url": "https://digi.ceskearchivy.cz/5660/{scan}",
+ "signature": "Mladé Bříště 4 1814-1850",
+ "parish": "Mladé Bříště",
+ "district": "Pelhřimov",
+ "places": [
+  "Mladé Bříště",
+  "Vystrkov",
+  "Komorovice",
+  "Záhoří"
+ ],
+ "records": {
+  "N": "1814–1850"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1823,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1842,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1847,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

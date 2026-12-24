@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9046",
+ "url": "https://digi.ceskearchivy.cz/9046",
+ "scan_url": "https://digi.ceskearchivy.cz/9046/{scan}",
+ "signature": "Moraveč (ev. ref.) 6 1784-1858",
+ "parish": "Moraveč (evangelický sbor H. V.)",
+ "district": "Pelhřimov",
+ "places": [
+  "Moraveč",
+  "Čakovice",
+  "Pejškov"
+ ],
+ "records": {
+  "O": "1784–1858"
+ },
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "place": "Čakovice",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1793,
+   "page": "37",
+   "place": "Pejškov",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1791,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1815,
+   "page": "38",
+   "place": "Pejškov",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1829,
+   "year_to": 1832,
+   "place": "Pejškov",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1829,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1835,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Do asi 1833 po obcích, od 1834 chronologicky. Bez rejstříku."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

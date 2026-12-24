@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9044",
+ "url": "https://digi.ceskearchivy.cz/9044",
+ "scan_url": "https://digi.ceskearchivy.cz/9044/{scan}",
+ "signature": "Moraveč (ev. ref.) 4 1858-1880",
+ "parish": "Moraveč (evangelický sbor H. V.)",
+ "district": "Pelhřimov",
+ "places": [
+  "Moraveč",
+  "Čakovice",
+  "Pejškov"
+ ],
+ "records": {
+  "N": "1858–1880"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1858,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1861,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1862,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1864,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1866,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1868,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1870,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1871,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1872,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Asi 4 zápisy na snímek, bez rejstříku."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

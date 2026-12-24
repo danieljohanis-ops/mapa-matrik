@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9047",
+ "url": "https://digi.ceskearchivy.cz/9047",
+ "scan_url": "https://digi.ceskearchivy.cz/9047/{scan}",
+ "signature": "Moraveč (ev. ref.) 7 1848-1872",
+ "parish": "Moraveč (evangelický sbor H. V.)",
+ "district": "Pelhřimov",
+ "places": [
+  "Moraveč",
+  "Čakovice",
+  "Pejškov"
+ ],
+ "records": {
+  "O": "1848–1872"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1870,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1870,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

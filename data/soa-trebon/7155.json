@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7155",
+ "url": "https://digi.ceskearchivy.cz/7155",
+ "scan_url": "https://digi.ceskearchivy.cz/7155/{scan}",
+ "signature": "Senožaty 11 1814-1855",
+ "parish": "Senožaty",
+ "district": "Pelhřimov",
+ "places": [
+  "Tukleky",
+  "Číhovice",
+  "Nečice",
+  "Syrov"
+ ],
+ "records": {
+  "Z": "1814–1855"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1833,
+   "place": "Tukleky",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1837,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1842,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1851,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1855,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Po vsích."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

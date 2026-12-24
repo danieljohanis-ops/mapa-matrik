@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11496",
+ "url": "https://digi.ceskearchivy.cz/11496",
+ "scan_url": "https://digi.ceskearchivy.cz/11496/{scan}",
+ "signature": "Senožaty 8C 1843-1943",
+ "parish": "Senožaty",
+ "district": "Pelhřimov",
+ "places": [
+  "Číhovice",
+  "Děkančice",
+  "Nečice",
+  "Otavožaty",
+  "Syrov",
+  "Tukleky"
+ ],
+ "records": {
+  "O": "1843–1943"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1845,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1875,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

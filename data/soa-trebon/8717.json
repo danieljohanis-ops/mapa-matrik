@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8717",
+ "url": "https://digi.ceskearchivy.cz/8717",
+ "scan_url": "https://digi.ceskearchivy.cz/8717/{scan}",
+ "signature": "Zachotín 7 1864-1917",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "O": "1864–1917"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1867,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Má elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

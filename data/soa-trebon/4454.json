@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4454",
+ "url": "https://digi.ceskearchivy.cz/4454",
+ "scan_url": "https://digi.ceskearchivy.cz/4454/{scan}",
+ "signature": "Jiřice 14 1868-1873",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "N": "1868–1873"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1873,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -244,12 +244,22 @@
    "place": "Mysletín",
    "note": "dodatek vzadu",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1874,
+   "by": "danieljohanis-ops"
   }
  ],
  "sources": [
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-15"
+  },
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
   }
  ]
 }

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4460",
+ "url": "https://digi.ceskearchivy.cz/4460",
+ "scan_url": "https://digi.ceskearchivy.cz/4460/{scan}",
+ "signature": "Jiřice 20 1843-1861",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "Z": "1843–1861"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1852,
+   "page": "46–47",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1855,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "S vnitřním rejstříkem."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8715",
+ "url": "https://digi.ceskearchivy.cz/8715",
+ "scan_url": "https://digi.ceskearchivy.cz/8715/{scan}",
+ "signature": "Zachotín 5 1866-1904",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "N": "1866–1904"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1870,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1873,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1875,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1879,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1882,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1885,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Folio ≈ snímek − 4 až 5."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

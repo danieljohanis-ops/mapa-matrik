@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5661",
+ "url": "https://digi.ceskearchivy.cz/5661",
+ "scan_url": "https://digi.ceskearchivy.cz/5661/{scan}",
+ "signature": "Mladé Bříště 5 1851-1917",
+ "parish": "Mladé Bříště",
+ "district": "Pelhřimov",
+ "places": [
+  "Komorovice",
+  "Mladé Bříště",
+  "Staré Bříště",
+  "Vystrkov"
+ ],
+ "records": {
+  "N": "1851–1917"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1907,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1853,
+   "place": "Vystrkov",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1854,
+   "place": "Vystrkov",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1854,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 361,
+   "type": "N",
+   "year": 1877,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 408,
+   "type": "N",
+   "year": 1898,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích: Komorovice sn. 1–103, Mladé Bříště od sn. 104, Staré Bříště kolem sn. 300, Vystrkov asi sn. 320–414 (jen do 1901)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

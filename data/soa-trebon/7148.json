@@ -15,12 +15,28 @@
    "type": "N",
    "year": 1802,
    "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1824,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1820,
+   "by": "danieljohanis-ops"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
   }
  ],
  "places": [

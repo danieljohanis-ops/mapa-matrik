@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4458",
+ "url": "https://digi.ceskearchivy.cz/4458",
+ "scan_url": "https://digi.ceskearchivy.cz/4458/{scan}",
+ "signature": "Jiřice 18 1860-1880",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice"
+ ],
+ "records": {
+  "O": "1860–1880"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1877,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "S rejstříkem."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

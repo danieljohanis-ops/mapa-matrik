@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11971",
+ "url": "https://digi.ceskearchivy.cz/11971",
+ "scan_url": "https://digi.ceskearchivy.cz/11971/{scan}",
+ "signature": "Vyskytná 8B 1820-1944",
+ "parish": "Vyskytná",
+ "district": "Pelhřimov",
+ "places": [
+  "Jankov"
+ ],
+ "records": {
+  "O": "1820–1944"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1822,
+   "page": "fol. 1",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1832,
+   "year_to": 1834,
+   "page": "fol. 4",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1834,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1835,
+   "year_to": 1837,
+   "page": "fol. 5",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1840,
+   "year_to": 1843,
+   "page": "fol. 7",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Kniha oddaných pro ves Jankov („Kniha oddaných pro wes Jankow“); snímek = dvojstrana, folio = snímek − 3. Elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

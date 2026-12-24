@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8714",
+ "url": "https://digi.ceskearchivy.cz/8714",
+ "scan_url": "https://digi.ceskearchivy.cz/8714/{scan}",
+ "signature": "Zachotín 4 1843-1865",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "N": "1843–1865"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1844,
+   "months": "III",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1844,
+   "months": "VIII",
+   "page": "fol. 9",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1844,
+   "year_to": 1845,
+   "months": "XII–II",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Folio ≈ snímek − 3. Rejstřík v knize Zachotín 10 (soa-trebon/8720)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

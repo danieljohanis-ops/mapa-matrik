@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4588",
+ "url": "https://digi.ceskearchivy.cz/4588",
+ "scan_url": "https://digi.ceskearchivy.cz/4588/{scan}",
+ "signature": "Kaliště 4 1834-1842",
+ "parish": "Kaliště",
+ "district": "Pelhřimov",
+ "places": [
+  "Kaliště"
+ ],
+ "records": {
+  "N": "1834–1842"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1834,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1834,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

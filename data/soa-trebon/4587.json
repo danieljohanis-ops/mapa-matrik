@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4587",
+ "url": "https://digi.ceskearchivy.cz/4587",
+ "scan_url": "https://digi.ceskearchivy.cz/4587/{scan}",
+ "signature": "Kaliště 3 1814-1834",
+ "parish": "Kaliště",
+ "district": "Pelhřimov",
+ "places": [
+  "Kaliště"
+ ],
+ "records": {
+  "N": "1814–1834"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1821,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1829,
+   "place": "Kaliště",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1829,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Řazeno po vsích; Kaliště pokračuje od str. 192 (asi sn. 97+)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

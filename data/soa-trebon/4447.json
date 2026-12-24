@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4447",
+ "url": "https://digi.ceskearchivy.cz/4447",
+ "scan_url": "https://digi.ceskearchivy.cz/4447/{scan}",
+ "signature": "Jiřice 7 1784-1825",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "O": "1784–1825"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1801,
+   "place": "Jiřice",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1812,
+   "year_to": 1814,
+   "place": "Jiřice",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1819,
+   "place": "Jiřice",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1820,
+   "place": "Jiřice",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1820,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Po vsích."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

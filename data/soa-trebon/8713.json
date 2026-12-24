@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8713",
+ "url": "https://digi.ceskearchivy.cz/8713",
+ "scan_url": "https://digi.ceskearchivy.cz/8713/{scan}",
+ "signature": "Zachotín 3 1808-1842",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "N": "1808–1842"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1811,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1823,
+   "page": "fol. 36",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1834,
+   "months": "XI–XII",
+   "page": "fol. 75",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Folio ≈ snímek − 4. Jmenný rejstřík je v knize Zachotín 10 (soa-trebon/8720)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

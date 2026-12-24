@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4461",
+ "url": "https://digi.ceskearchivy.cz/4461",
+ "scan_url": "https://digi.ceskearchivy.cz/4461/{scan}",
+ "signature": "Jiřice 21 1862-1887",
+ "parish": "Jiřice",
+ "district": "Pelhřimov",
+ "places": [
+  "Jiřice",
+  "Hněvkovice",
+  "Lhotice",
+  "Lhotka",
+  "Petrovice",
+  "Vitice"
+ ],
+ "records": {
+  "Z": "1862–1887"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1865,
+   "page": "12",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1866,
+   "page": "16–17",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1869,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1871,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1873,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1877,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1878,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Stránkováno."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

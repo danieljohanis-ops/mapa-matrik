@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9051",
+ "url": "https://digi.ceskearchivy.cz/9051",
+ "scan_url": "https://digi.ceskearchivy.cz/9051/{scan}",
+ "signature": "Moraveč (ev. ref.) 11 1848-1888",
+ "parish": "Moraveč (evangelický sbor H. V.)",
+ "district": "Pelhřimov",
+ "places": [
+  "Moraveč",
+  "Čakovice",
+  "Pejškov"
+ ],
+ "records": {
+  "Z": "1848–1888"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1859,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1869,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1870,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1871,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1872,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Asi 8 zápisů na snímek, ročník u každého zápisu."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

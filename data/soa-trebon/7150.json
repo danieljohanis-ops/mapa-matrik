@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7150",
+ "url": "https://digi.ceskearchivy.cz/7150",
+ "scan_url": "https://digi.ceskearchivy.cz/7150/{scan}",
+ "signature": "Senožaty 6 1835-1887",
+ "parish": "Senožaty",
+ "district": "Pelhřimov",
+ "places": [
+  "Číhovice",
+  "Děkančice",
+  "Nečice",
+  "Otavožaty",
+  "Syrov",
+  "Tukleky"
+ ],
+ "records": {
+  "N": "1835–1887"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1843,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1846,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1850,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1853,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1856,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1859,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1861,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1862,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Oddíly po vsích; Tukleky asi sn. 37–88. Rejstřík: kniha 16 (soa-trebon/7160)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

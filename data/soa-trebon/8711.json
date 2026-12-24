@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8711",
+ "url": "https://digi.ceskearchivy.cz/8711",
+ "scan_url": "https://digi.ceskearchivy.cz/8711/{scan}",
+ "signature": "Zachotín 1 1784-1799",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "N": "1784–1799",
+  "O": "1784–1799",
+  "Z": "1784–1799"
+ },
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1798,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Řazeno po vsích."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

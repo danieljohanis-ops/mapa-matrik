@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8624",
+ "url": "https://digi.ceskearchivy.cz/8624",
+ "scan_url": "https://digi.ceskearchivy.cz/8624/{scan}",
+ "signature": "Vyskytná 4 1800-1843",
+ "parish": "Vyskytná",
+ "district": "Pelhřimov",
+ "places": [
+  "Vyskytná"
+ ],
+ "records": {
+  "N": "1800–1843"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1811,
+   "page": "fol. 27",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Jen ves Vyskytná (sloupec čísla domu); Jankov a další přifařené vsi po 1800 v této knize nejsou."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

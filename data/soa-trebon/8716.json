@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8716",
+ "url": "https://digi.ceskearchivy.cz/8716",
+ "scan_url": "https://digi.ceskearchivy.cz/8716/{scan}",
+ "signature": "Zachotín 6 1812-1864",
+ "parish": "Zachotín",
+ "district": "Pelhřimov",
+ "places": [
+  "Zachotín",
+  "Častonín",
+  "Jelcovy Lhotky",
+  "Kladiny",
+  "Kocourovy Lhotky",
+  "Petrkov",
+  "Velký Rybník",
+  "Žirov"
+ ],
+ "records": {
+  "O": "1812–1864"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1829,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1836,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1843,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Strana ≈ snímek − 1. Rejstřík v knize Zachotín 10 (soa-trebon/8720)."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

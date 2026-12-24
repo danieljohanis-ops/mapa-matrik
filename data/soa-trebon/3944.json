@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3944",
+ "url": "https://digi.ceskearchivy.cz/3944",
+ "scan_url": "https://digi.ceskearchivy.cz/3944/{scan}",
+ "signature": "Humpolec 14 1870-1898",
+ "parish": "Humpolec",
+ "district": "Pelhřimov",
+ "places": [
+  "Humpolec"
+ ],
+ "records": {
+  "O": "1870–1898"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 318,
+   "type": "O",
+   "year": 1898,
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}

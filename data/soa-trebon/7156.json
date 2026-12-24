@@ -27,12 +27,34 @@
    "type": "Z",
    "year": 1878,
    "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1866,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1869,
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1872,
+   "by": "danieljohanis-ops"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
   }
  ],
  "places": [

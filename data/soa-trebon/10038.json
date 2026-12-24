@@ -137,12 +137,22 @@
    "year": 1938,
    "months": "XII",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 246,
+   "type": "O",
+   "year": 1929,
+   "by": "danieljohanis-ops"
   }
  ],
  "sources": [
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-15"
+  },
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
   }
  ]
 }

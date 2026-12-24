@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10061",
+ "url": "https://digi.ceskearchivy.cz/10061",
+ "scan_url": "https://digi.ceskearchivy.cz/10061/{scan}",
+ "signature": "Humpolec 36A 1844-1938",
+ "parish": "Humpolec",
+ "district": "Pelhřimov",
+ "places": [
+  "Světlice",
+  "Vystrkov"
+ ],
+ "records": {
+  "O": "1844–1938"
+ },
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1870,
+   "page": "22",
+   "by": "danieljohanis-ops"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1896,
+   "page": "47",
+   "by": "danieljohanis-ops"
+  }
+ ],
+ "notes": [
+  "Kniha oddaných pro Světlici a okolí; strana ≈ snímek − 1. Má elektronický rejstřík."
+ ],
+ "sources": [
+  {
+   "by": "danieljohanis-ops",
+   "date": "2026-12-24"
+  }
+ ]
+}
